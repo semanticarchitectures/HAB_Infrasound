@@ -1,0 +1,50 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mex*
+*.mlappinstall
+*.mltbx
+
+# Simulink generated files
+*.slxc
+slprj/
+
+# MATLAB code generation
+codegen/
+
+# MATLAB app packaging
+*.mlappinstall
+*.mltbx
+requiredAddOns.xml
+
+# Output directory (simulation results)
+output/*.mat
+output/*.fig
+output/*.png
+output/*.pdf
+output/*.json
+output/*.bin
+
+# Temporary and cache files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+*.code-workspace
+
+# MATLAB Preferences
+matlab.prf
+
+# Compiled MEX files
+*.mexa64
+*.mexmaci64
+*.mexmaca64
+*.mexw64
